@@ -1,0 +1,33 @@
+name: Problem with a definition
+description: An app definition is wrong, out of date, or doesn't match the app list.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping! Leave out tenant, app and group IDs, domains, account names and secrets, also in pictures.
+  - type: input
+    id: definition
+    attributes:
+      label: Which definition
+      description: The name of the JSON file or the app, for example "PowerShell 7".
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Which platform
+      description: The system and version of the devices, for example "Windows 11 24H2". For a mistake in the file itself, "Windows" is enough.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: Name the setting, what it says now, and what it should say. For a message from Intune, copy its text without the IDs.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Where does the right value come from
+      description: A link to the Store page or Microsoft's docs, if you have one.
