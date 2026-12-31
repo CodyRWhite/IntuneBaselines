@@ -51,7 +51,7 @@ There's no import script here, so treat the files as your reference:
 
 - **Uninstall assignments are real.** Assigned to all devices, they remove those apps everywhere in
   scope. Read the list first and try it on a test group.
-- **IDs don't carry over.** The app, assignment and group IDs in the files won't match your tenant.
+- **IDs don't carry over.** The app and assignment IDs in the files won't match your tenant.
 - **The details are a snapshot.** Descriptions, links and identifiers date from when the
   files were saved, so check them in the Store search when you add an app.
 
