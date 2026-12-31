@@ -1,0 +1,19 @@
+name: Something else
+description: An idea, a new definition, a question, or a problem with the docs.
+body:
+  - type: markdown
+    attributes:
+      value: Leave out tenant, app and group IDs, domains, account names and secrets, also in pictures.
+  - type: textarea
+    id: about
+    attributes:
+      label: What is it about
+      description: Name the app, page or part if there is one.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What should be different
+    validations:
+      required: true
